@@ -1,23 +1,13 @@
 # spaceengineer — project instructions
 
-This project follows **Vela's coding-agent operating standard** (source of truth: the velaHub
-orchestration roles + skills). The rules that matter for building this game are distilled below,
-plus project-specific conventions. Per Vela's meta-rule, skills/roles stay project-agnostic and
-project specifics live here.
+The global working rules in `~/.claude/CLAUDE.md` apply. This file holds only the rules of this project.
 
 > Working title: **Rigger's Hullworks** (diegetic — named after the player's in-game ship workshop).
 > The `spaceengineer` folder/config id is a legacy placeholder. Design is the source of truth in `documentation/`.
 
-## How to work (Vela coding-agent rules)
+## How to work
 
-The global working rules apply: lead with the outcome, act when the path is clear, pause only for
-real stakes, audit claims against evidence, a question's deliverable is your assessment, match
-effort to the task.
-
-**Ponytail always on.** Climb the ladder: does it need to exist (YAGNI) → engine/stdlib feature →
-existing dependency → one line → only then minimal code. Shortest working diff; no unrequested
-abstractions or dependencies. Never simplify away validation, error handling, security, determinism,
-or feel-tunables-in-data.
+**Ponytail always on** (global rule 9). Never simplify away determinism or feel-tunables-in-data either.
 
 **Reuse before building; tight scope.** Search the project first and extend existing systems instead
 of reimplementing. Solve the requested problem only — no unrelated drive-by changes. Design small,
